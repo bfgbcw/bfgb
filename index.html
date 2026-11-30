@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c34">
+  <meta name="description" content="A little laughter for a brighter future. Discover a random joke with BFGB.">
+  <title>Bright Future Jokes | BFGB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="BFGB home">
+      <span class="brand-mark" aria-hidden="true">B<span>F</span></span>
+      <span class="brand-name">BFGB<small>BRIGHT FUTURE GLOBAL BUSINESS</small></span>
+    </a>
+    <a class="header-link" href="#about">About BFGB <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> A brighter moment starts here</p>
+        <h1 id="page-title">Good things<br>happen when<br>we <span class="highlight">laugh.</span></h1>
+        <p class="intro">A little joy can open up a world of possibility. Take a quick break and let us find you a reason to smile.</p>
+        <div class="hero-note"><span class="sparkle" aria-hidden="true">✳</span><span>Fresh joke, fresh perspective.<br><strong>That’s a bright idea.</strong></span></div>
+      </div>
+
+      <div class="joke-panel" aria-live="polite" aria-busy="false">
+        <div class="panel-top"><span class="panel-label"><span class="sun-icon" aria-hidden="true">☀</span> YOUR DAILY BRIGHT SPOT</span><span class="card-count">A LITTLE JOY <span>01</span></span></div>
+        <div class="joke-content">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <div id="joke" class="joke-text">Why did the scarecrow win an award?</div>
+          <div id="punchline" class="punchline">Because he was outstanding in his field.</div>
+        </div>
+        <div class="panel-bottom">
+          <span id="joke-category" class="category">RANDOM LAUGH</span>
+          <button id="new-joke" class="joke-button" type="button"><span class="button-label">Make me smile</span><span class="button-icon" aria-hidden="true">↻</span></button>
+        </div>
+        <p id="status" class="status" role="status">Powered by a little curiosity and the JokeAPI.</p>
+      </div>
+      <div class="decor decor-one" aria-hidden="true">✳</div><div class="decor decor-two" aria-hidden="true">✦</div>
+    </section>
+
+    <section id="about" class="mission-strip" aria-label="About BFGB">
+      <div class="mission-label"><span class="mission-icon" aria-hidden="true">↗</span><span>OUR BIGGER<br>PICTURE</span></div>
+      <p>Connecting opportunities.<br><strong>Creating a brighter future.</strong></p>
+      <a href="mailto:hello@bfgb.global" class="contact-link">Let’s build something bright <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> BFGB — Bright Future Global Business Limited</span><span>Global Business <i>·</i> Bright Future</span></footer>
+</body>
+</html>
