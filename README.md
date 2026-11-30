@@ -1,6 +1,6 @@
 # Bright Future Jokes — BFGB
 
-A cheerful, responsive joke generator landing page for **Bright Future Global Business Limited**. It uses JokeAPI to fetch safe, two-part jokes, and gracefully falls back to local jokes when the API is unavailable.
+A cheerful, responsive joke generator landing page for **Bright Future Global Business**. It uses JokeAPI to fetch safe, two-part jokes, and gracefully falls back to local jokes when the API is unavailable.
 
 ## Run locally
 
